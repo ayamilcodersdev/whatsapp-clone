@@ -23,6 +23,12 @@ A modern browser. The demo may use externally hosted icons or images.
 
 ## How the files fit together
 
+| Path | Role |
+| --- | --- |
+| [`index.html`](index.html) | Chat-screen markup |
+| [`style.css`](style.css) | Presentation |
+| [`whatsappclon.js`](whatsappclon.js) | Demo script |
+
 HTML defines the overall interface, CSS handles appearance, and the named JavaScript file contains demo behavior.
 
 ## Troubleshooting
