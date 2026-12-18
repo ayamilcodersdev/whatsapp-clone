@@ -1,5 +1,11 @@
 # Messaging Interface Demo
 
+![Stack](https://img.shields.io/badge/Stack-HTML%20%2F%20CSS%20%2F%20JavaScript-0552df?style=flat-square) ![Project type](https://img.shields.io/badge/Project%20type-Messaging%20UI%20demo-0f3cb0?style=flat-square)
+
+[Prerequisites](#prerequisites) · [Walkthrough](#step-by-step-walkthrough) · [File flow](#how-the-files-fit-together) · [Troubleshooting](#troubleshooting)
+
+---
+
 A static messaging UI prototype, separate from WhatsApp. It is not a messaging service and does not connect to WhatsApp accounts.
 
 Open `index.html` to preview the interface. Keep `style.css` and `whatsappclon.js` beside it. Some icons or demo images require internet access. Use sample messages only.
@@ -21,8 +27,14 @@ HTML defines the overall interface, CSS handles appearance, and the named JavaSc
 
 ## Troubleshooting
 
+<details>
+<summary>Common preview and setup issues</summary>
+
 If content appears without icons, check external assets separately from the local page. Use the browser console to identify missing scripts or styles.
+
+</details>
 
 ## Scope and limitations
 
-This is not connected to the real messaging service; do not enter sensitive information.
+> [!NOTE]
+> This is not connected to the real messaging service; do not enter sensitive information.
